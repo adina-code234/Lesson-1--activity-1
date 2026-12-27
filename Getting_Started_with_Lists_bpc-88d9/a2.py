@@ -1,5 +1,15 @@
 # 1) Define a function `match_words(words)` that takes a list of words as input.
-
+def match_words(words):
+    ctr = 0
+    lst = []
+    for word in words:
+        if len(word) > 1 and word[0] == word[-1]:
+            ctr += 1
+            lst.append(word)
+    print("List of workds with the first and last charecter same is ", lst)
+    return ctr
+count = match_words(['abc', 'cfc', 'xyz', 'aba', '1221'])
+print("Number of words having last and first words same is ", count)
 # 2) Inside the function, initialize:
 #    a) `ctr = 0` to count how many words match the condition.
 #    b) `lst = []` to store the words whose first and last characters are the same.
