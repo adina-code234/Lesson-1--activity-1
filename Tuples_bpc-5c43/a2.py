@@ -1,6 +1,14 @@
 # 1) Define a function `palind(r)` to check whether a tuple is a palindrome
 #    (meaning it reads the same forward and backward).
-
+def palind(r):
+    e = len(r) - 1
+    s = 0
+    while s < e:
+        if r[s] != r[e]:
+            return False
+        s += 1
+        e -= 1
+    return True
 # 2) Inside the function:
 #    a) Set `e = len(r) - 1` to point to the last index of the tuple.
 #    b) Set `s = 0` to point to the first index of the tuple.
@@ -16,7 +24,11 @@
 #    (This means the tuple is a palindrome.)
 
 # 5) Create a tuple `r = (1, 2, 3, 3, 2, 1)`.
-
+r = (1, 2, 3, 3, 2, 1,)
 # 6) Call the function `palind(r)`:
 #    a) If it returns True, print "The Tuple is Flip-Flop".
 #    b) Otherwise, print "The Tuple is not Flip-Flop".
+if palind(r):
+    print("The Tuple is Flip-Flop")
+else:
+    print("The Tuple is not Flip-Flop")
